@@ -44,7 +44,7 @@ boolean|Boolean
 
 ### - 박싱(Boxing)과 언박싱(Unboxing)
 
-<img src="https://user-images.githubusercontent.com/94538575/158049800-17e9dc26-092e-4acf-a3cc-b8f528b97343.png" width="50%" heigth="50%">
+<img src="https://user-images.githubusercontent.com/94538575/158049800-17e9dc26-092e-4acf-a3cc-b8f528b97343.png" width="60%" heigth="60%">
 
 
 - 박싱 : 기본타입의 데이터 -> 래퍼 클래스의 인스턴스로 변환하는 과정
