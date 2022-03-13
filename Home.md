@@ -35,6 +35,4 @@
       - Kruskal
       - Prim
    - 기타
-- StringTokenizer
-- String vs StringBuffer vs StringBuilder
-- Scanner vs BufferedReader
+
