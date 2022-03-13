@@ -35,4 +35,18 @@
       - Kruskal
       - Prim
    - 기타
+      - 비트 연산
+      - 진수 변환
+      - 재귀(Recursion)
+      - 유클리드 호제법(최대공약수, 최소공배수)
+      - 투포인터(슬라이딩 윈도우)
+      - 조합, 순열
+      - 파라메트릭 서치
+      - 최장 증가 수열(LIS)
+      - 최소 공통 조상(LCA)
+      - 비트 마스크(BitMask)
+      - Matching Parenthesis problem
+      - Variables / Pointers manipulation
+      - reverse linked list(duplicates, removing duplicates)
+      - Custom data structures(Object oriented programming)
 
