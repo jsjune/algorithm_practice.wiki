@@ -1,5 +1,40 @@
 - 시간복잡도, 빅오(BIg-O)표기법
 - 자료구조 List, Set, Map
+- 알고리즘의 종류
+   - 탐색(Search)
+      - 선형 탐색(Linear Search)
+      - 이분(이진) 탐색(Binary Search)
+      - 순차 탐색(Sequential Search)
+      - 해시 탐색(Hash Search)
+   - 정렬(Sorting)
+      - 버블 정렬(Bubble Sort)
+      - 선택 정렬(Selection Sort)
+      - 삽입 정렬(Insertion Sort)
+      - 퀵 정렬(Quick Sort)
+      - 병합 정렬(Merge Sort)
+      - 힙 정렬(Heap Sort)
+      - 기수 정렬(Radix Sort)
+      - 계수 정렬(Count SOrt)
+   - 완전 탐색
+      - 브루트 포스(Brute Force)
+      - 비트 마스크(Bit Mask)
+      - 백트래킹
+      - 재귀함수
+      - 순열
+      - BFS(너비 우선 탐색) & DFS(깊이 우선 탐색)
+   - 분할 정복
+   - 동적 계획법(Dynamic Programming)
+   - 그리디(Greedy)
+   - 트리
+      - 이진 검색 트리(Binary Search Tree)
+   - 최단 경로
+      - Floyd-Warshall
+      - 다익스트라(Dijkstra)
+      - Bellman-Ford
+   - 최소 신장 트리(MST, Minimum Spanning Tree)
+      - Kruskal
+      - Prim
+   - 기타
 - StringTokenizer
 - String vs StringBuffer vs StringBuilder
 - Scanner vs BufferedReader
