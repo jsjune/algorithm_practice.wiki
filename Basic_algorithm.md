@@ -43,7 +43,7 @@ sb.append("world");
    - 스레드에 안전한지 여부가 전혀 관계 없는 프로그램을 개발할 경우
    - 문자열 연산이 많고 단일쓰레드이거나 동기화를 고려하지 않아도 되는 경우
 
-<br><br><br>
+<br><br><br><br><br>
 
 # Scanner vs BufferedReader
 ### - Scanner 
