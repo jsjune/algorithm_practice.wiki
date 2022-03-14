@@ -61,15 +61,15 @@ Scanner sc = new Scanner(System.in);
 <br><br>
 
 ### - BufferedReader
+```
+BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+```
 - InputStreamReader를 통해 바이트 단위의 데이터를 char로 처리한다.
 - buffer를 이용해서 문자를 쌓아두고 한 번에 문자열처럼 보낸다.
 - br.readline() 메서드는 한줄을 통으로 String으로 받아온다.
 - inputStream -> InputStreamReader -> BufferReader
 - 위 과정을 통해 byte, char, String 타입으로 변환이 된다.
 - 버퍼가 있는 스트림이고, 정규식 검사를 하지 않기 때문에 빠르다.
-```
-BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
-```
 
 <br><br>
 
