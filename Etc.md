@@ -51,7 +51,7 @@ sb.append("world");
 - InputStreamReader를 통해 StreamDecoder를 호출한다.
 - 바이트 단위 데이터를 Character 단위 데이터로 변환한다.
 - 이후 next(), nextInt(), nextDouble(), nextFloat() 등을 통해 값을 받는다.
-   - 참고로 효율정이 떨어지는 이유는 뒤에 정규식 검사를 많이 하기 때문이다.
+   - 참고로 효율성이 떨어지는 이유는 뒤에 정규식 검사를 많이 하기 때문이다.
 ```
 Scanner sc = new Scanner(System.in);
 ```
@@ -70,6 +70,7 @@ BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
 - inputStream -> InputStreamReader -> BufferReader
 - 위 과정을 통해 byte, char, String 타입으로 변환이 된다.
 - 버퍼가 있는 스트림이고, 정규식 검사를 하지 않기 때문에 빠르다.
+- 키보드의 입력이 있을 때마다 바로 이동시키는 것 보다는, 중간에 버퍼를 두어 한번에 묶어 보내는 것이 더 효율적이고 빠른 방법이다.
 
 <br><br>
 
