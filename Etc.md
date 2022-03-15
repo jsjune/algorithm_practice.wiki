@@ -1,4 +1,4 @@
-# String vs StringBuffer vs StringBuilder
+# - String vs StringBuffer vs StringBuilder
 ### - String
 - String은 불변(immutable)의 속성을 갖는다.
 ```
@@ -45,7 +45,7 @@ sb.append("world");
 
 <br><br><br><br><br>
 
-# Scanner vs BufferedReader
+# - Scanner vs BufferedReader
 ### - Scanner 
 - InputStream을 받아온다.
 - InputStreamReader를 통해 StreamDecoder를 호출한다.
