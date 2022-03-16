@@ -1,4 +1,4 @@
-# String 클래스
+# - String 클래스
 메서드|설명
 ---|---
 String(char[] value)|주어진 문자열(value)을 갖는 String 인스턴스를 생성한다.
@@ -26,3 +26,15 @@ String toUpperCase()|모든 문자열을 대문자로 변환하여 반환한다.
 String toString()|String 인스턴스에 저장되어 있는 문자열을 반환한다.
 String trim()|문자열의 왼쪽 끝과 오른쪽 끝에 있는 공백을 없앤 결과를 반환한다. 이 때 문자열 중간에 있는 공백은 제거되지 않는다.
 static String valueOf(boolean b)<br>static String valueOf(char c)<br>static String valueOf(int i)<br>static String valueOf(long l)<br>static String valueOf(float f)<br>static String valueOf(double d)<br>static String valueOf(object o)|지정된 값을 문자열로 변환하여 반환한다. 참조변수의 경우, toString()을 호출한 결과를 반환한다.
+
+<br><br><br>
+
+# - StringBuffer/StringBuiler
+메소드|설명
+---|---
+StringBuffer()
+StringBuffer(int length)
+StringBuffer(String str)
+StringBuffer append()
+StringBuffer append()
+StringBuffer append()
