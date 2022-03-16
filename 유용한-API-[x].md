@@ -47,3 +47,14 @@ void setCharAt(int index, char ch)|지정된 위치의 문자를 주어진 문�
 void setLength(int newLength)|지정된 길이로 문자열의 길이를 변경한다. 길이를 늘리는 경우에 나머지 빈 공간을 널문자 '\u0000'로 채운다.
 String toString()|StringBuffer 인스턴스의 문자열을 String으로 반환
 String substring(int start)<br>String subString(int start, int end)|지정된 범위 내의 문자열을 String으로 뽑아서 반환한다. 시작위치(start)만 지정하면 시작위치부터 문자열 끝까지 뽑아서 반환한다.
+
+<br><br><br>
+
+# - StringTokenizer
+메소드|설명
+---|---
+StringTokenizer(String str, String delim)|문자열(str)을 지정된 구분자(delim)로 나누는 StringTokenizer를 생성한다. (구분자는 토큰으로 간주되지 않는다.)
+StringTokenizer(String str, String delim, boolean returnDelims)|문자열(str)을 지정된 구분자(delim)로 나누는 StringTokenizer를 생성한다. returnDelims의 값을 true로 하면 구분자도 토큰으로 간주된다.
+int countTokens()|전체 토큰의 수를 반환한다.
+boolean hasMoreTokens()|토큰이 남아있는지 알려준다.
+String nextToken()|다음 토큰을 반환한다.
